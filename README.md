@@ -1,7 +1,9 @@
 # ExpenseTracker
-<img width="333" height="754" alt="image" src="https://github.com/user-attachments/assets/d7a729f7-b8df-4465-b073-56bb554fd943" />
-<img width="328" height="757" alt="image" src="https://github.com/user-attachments/assets/4c526ebf-0411-4f2c-bbd2-1f801b8f3fda" />
-<img width="337" height="755" alt="image" src="https://github.com/user-attachments/assets/42afb148-6dc2-4136-ba75-0c7ba51c7559" />
+<img width="1080" height="2400" alt="homepage finance tracker" src="https://github.com/user-attachments/assets/d7e90f10-c281-4e79-895f-ae2c52aee6ab" />
+<img width="1080" height="2400" alt="Screenshot_20261202_200554" src="https://github.com/user-attachments/assets/c4d79d30-3d4c-4c0d-ac9a-3318a18c7f27" />
+<img width="1080" height="2400" alt="Screenshot_20261202_200548" src="https://github.com/user-attachments/assets/1bfda67e-05d3-4915-96d6-366c427e2ff2" />
+<img width="1080" height="2400" alt="settings" src="https://github.com/user-attachments/assets/63c325f6-0c24-405f-a413-1ca6f7c0355c" />
+
 
 
 
